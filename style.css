@@ -1,0 +1,98 @@
+body{
+    margin: 0;
+    background-color: #ff99c5;
+}
+.navbar{
+    background-color: 	  #ffcce2;
+    margin: 0px;
+    
+}
+.navbar:hover{
+ background-color: #ff4495;
+ 
+}
+h3{
+    padding: 10px 10px;
+    margin-right: 10px;
+}
+.head{
+    padding: 20px 20px;
+    text-align: center;
+    font-family:Arial,sans-serif;
+    font-weight: 900;
+}
+.head1{
+   padding: 20px 20px;
+    text-align: center;
+    font-family:Arial,sans-serif;
+    font-weight: 900;
+    
+}
+.card{
+    object-fit: cover;
+}
+.card:hover{
+    
+box-shadow: 0px 0px 20px 10px #ff4495 ;
+}
+span{
+    color: #ff4495;
+}
+.skill{
+    font-family: Arial,sans-serif;
+    font-weight: 900;
+    color: #ff4495;
+}
+.text{
+    background-color: #ff4495;
+    border-radius: 5%;
+    border: 3px solid #ffcce2 ;
+    height: 100px;
+    text-align: center;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    padding: 20px 20px;
+}
+p{
+    text-align: center;
+}
+button{
+    width: 100%;
+}
+.our:hover{
+    color: #ff4495;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 900;
+    text-align: center;
+    margin-top: 30px;
+}
+.our1{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 900;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.foot{
+     font-family: 'Times New Roman', Times, serif;
+    font-weight: 900;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.sit{
+    font-family:serif;
+    font-weight: 900;
+}
+.info{
+    width: 100%;
+    background-color: #ff4495;
+    height: 400px;
+}
+img{
+    transition: 0.5s;
+}
+img:hover{
+    transform: scale(1.1);
+}
